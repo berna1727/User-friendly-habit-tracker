@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Ajanda</string>
+    <string name="widget_name">Bugün</string>
+    <string name="widget_description">Bugünün listesi; işaretlemek ve hızlıca yazmak için.</string>
+    <string name="widget_add">Yeni görev yaz</string>
+    <string name="widget_empty">Bugüne yazılmış bir şey yok.</string>
+    <string name="widget_sample_1">ilaçlarımı aldım</string>
+    <string name="widget_sample_2">çayı demle</string>
+</resources>

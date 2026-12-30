@@ -1,0 +1,5 @@
+<!-- Renk kodla verilir. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#FFFFFF" />
+    <corners android:radius="0dp" />
+</shape>

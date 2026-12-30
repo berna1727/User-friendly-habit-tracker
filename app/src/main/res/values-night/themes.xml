@@ -1,0 +1,12 @@
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/window</item>
+    </style>
+    <color name="window">#292631</color>
+    <color name="widget_ink">#E6E9ED</color>
+    <color name="widget_muted">#AAB2BD</color>
+    <color name="widget_frame">#7F8794</color>
+    <color name="widget_line">#43414B</color>
+    <color name="widget_accent">#967BDC</color>
+    <color name="widget_on_accent">#000000</color>
+</resources>

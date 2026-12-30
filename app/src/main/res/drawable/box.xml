@@ -1,0 +1,5 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="22dp" android:height="22dp"
+    android:viewportWidth="22" android:viewportHeight="22">
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="1.5" android:pathData="M6,0.75h10a5.25,5.25 0,0 1,5.25 5.25v10a5.25,5.25 0,0 1,-5.25 5.25h-10a5.25,5.25 0,0 1,-5.25 -5.25v-10a5.25,5.25 0,0 1,5.25 -5.25z" />
+</vector>
